@@ -1,0 +1,134 @@
+﻿@{
+    ViewData["Title"] = "Vision";
+}
+
+<div class="header">
+    <p class="header-eyebrow">✦ AI Vision</p>
+    <h1>Image <span>Analyzer</span></h1>
+    <p>
+        Upload any image and ask a question about it.<br />
+        The AI will analyze the contents and respond instantly.
+    </p>
+</div>
+
+<div class="vision-card">
+
+    <div class="vision-upload-area" id="uploadArea">
+        <input type="file" id="imageInput" name="image" accept="image/*" required />
+        <div class="upload-placeholder" id="uploadPlaceholder">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <polyline points="21 15 16 10 5 21" />
+            </svg>
+            <span>Click or drag an image here</span>
+            <span class="upload-sub">PNG, JPG, WEBP, GIF supported</span>
+        </div>
+        <img id="preview" src="" alt="Preview" />
+    </div>
+
+    <div class="vision-form-wrap">
+        <div class="input-row vision-input-row">
+            <input type="text" id="questionInput" placeholder="Ask something about the image…" autocomplete="off" />
+            <button type="button" id="visionSendBtn">Analyze ↗</button>
+        </div>
+    </div>
+
+    <div class="vision-reply-header">
+        <div class="reply-dot" id="visionDot"></div>
+        <span id="visionStatusLabel">waiting for input</span>
+    </div>
+
+    <pre id="visionResult" class="vision-result placeholder">Analysis will appear here…</pre>
+
+</div>
+
+@section Scripts {
+    <script>
+        const uploadArea    = document.getElementById('uploadArea');
+        const imageInput    = document.getElementById('imageInput');
+        const preview       = document.getElementById('preview');
+        const placeholder   = document.getElementById('uploadPlaceholder');
+        const questionInput = document.getElementById('questionInput');
+        const sendBtn       = document.getElementById('visionSendBtn');
+        const result        = document.getElementById('visionResult');
+        const dot           = document.getElementById('visionDot');
+        const lbl           = document.getElementById('visionStatusLabel');
+
+        uploadArea.addEventListener('click', (e) => {
+            if (e.target !== imageInput) imageInput.click();
+        });
+
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('drag-over');
+        });
+        uploadArea.addEventListener('dragleave', () => uploadArea.classList.remove('drag-over'));
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('drag-over');
+            const file = e.dataTransfer.files[0];
+            if (file && file.type.startsWith('image/')) {
+                imageInput.files = e.dataTransfer.files;
+                showPreview(file);
+            }
+        });
+
+        imageInput.addEventListener('change', () => {
+            const file = imageInput.files[0];
+            if (file) showPreview(file);
+        });
+
+        function showPreview(file) {
+            const url = URL.createObjectURL(file);
+            preview.src = url;
+            preview.style.display = 'block';
+            placeholder.style.display = 'none';
+            uploadArea.classList.add('has-image');
+        }
+
+        questionInput.addEventListener('keydown', e => {
+            if (e.key === 'Enter') analyze();
+        });
+        sendBtn.addEventListener('click', analyze);
+
+        function setStatus(state, text) {
+            lbl.textContent = text;
+            dot.className = 'reply-dot' + (state === 'active' ? ' active' : '');
+        }
+
+        async function analyze() {
+            if (!imageInput.files[0]) {
+                uploadArea.classList.add('shake');
+                uploadArea.addEventListener('animationend', () => uploadArea.classList.remove('shake'), { once: true });
+                return;
+            }
+
+            sendBtn.disabled = true;
+            result.className = 'vision-result thinking-dots';
+            result.textContent = 'Analyzing image';
+            setStatus('active', 'processing…');
+
+            try {
+                const fd = new FormData();
+                fd.append('image',    imageInput.files[0]);
+                fd.append('question', questionInput.value.trim() || 'What is in this image?');
+
+                const resp = await fetch('/Vision/Analyze', { method: 'POST', body: fd });
+                if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+
+                const data = await resp.json();
+                result.className = 'vision-result';
+                result.textContent = data.description ?? 'No response from agent.';
+                setStatus('idle', 'analysis complete');
+
+            } catch (err) {
+                result.className = 'vision-result error-state';
+                result.textContent = `Error: ${err.message}`;
+                setStatus('idle', 'error');
+            } finally {
+                sendBtn.disabled = false;
+            }
+        }
+    </script>
+}

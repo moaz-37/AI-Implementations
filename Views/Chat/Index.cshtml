@@ -1,0 +1,147 @@
+﻿@{
+    ViewData["Title"] = "Chat";
+}
+
+<div class="header">
+    <p class="header-eyebrow">✦ AI Chat</p>
+    <h1>Multi‑turn <span>Chat</span></h1>
+    <p>
+        Ask anything. The assistant remembers the full conversation.<br />
+        Adjust temperature to control creativity vs. precision.
+    </p>
+</div>
+
+<div class="chat-card">
+
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-empty" id="chatEmpty">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+            <span>No messages yet — start the conversation</span>
+        </div>
+    </div>
+
+    <div class="chat-form-wrap">
+
+        <div class="temp-row">
+            <span class="temp-label">Temperature</span>
+            <input type="range" id="temp" min="0" max="2" step="0.1" value="0.7" />
+            <span class="temp-badge" id="tempVal">0.7</span>
+            <span class="temp-hint" id="tempHint">Balanced</span>
+        </div>
+
+        <div class="input-row">
+            <textarea id="chatInput" rows="1" placeholder="Type a message…" autocomplete="off"></textarea>
+            <div class="btn-col">
+                <button type="button" id="sendBtn">Send ↗</button>
+                <button type="button" id="clearBtn">Clear</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const win      = document.getElementById('chatWindow');
+        const empty    = document.getElementById('chatEmpty');
+        const input    = document.getElementById('chatInput');
+        const sendBtn  = document.getElementById('sendBtn');
+        const clearBtn = document.getElementById('clearBtn');
+        const temp     = document.getElementById('temp');
+        const tempVal  = document.getElementById('tempVal');
+        const tempHint = document.getElementById('tempHint');
+
+        let history = [];
+
+        temp.oninput = () => {
+            const v = parseFloat(temp.value);
+            tempVal.textContent = v.toFixed(1);
+            tempHint.textContent = v <= 0.4 ? 'Precise'
+                                 : v <= 0.8 ? 'Balanced'
+                                 : v <= 1.4 ? 'Creative' : 'Wild';
+        };
+
+        clearBtn.onclick = () => {
+            history = [];
+            win.innerHTML = '';
+            win.appendChild(empty);
+            empty.style.display = 'flex';
+        };
+
+        input.addEventListener('input', () => {
+            input.style.height = 'auto';
+            input.style.height = Math.min(input.scrollHeight, 140) + 'px';
+        });
+
+        input.addEventListener('keydown', e => {
+            if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); }
+        });
+
+        sendBtn.onclick = send;
+
+        async function send() {
+            const message = input.value.trim();
+            if (!message) return;
+
+            input.value = '';
+            input.style.height = 'auto';
+            sendBtn.disabled = true;
+            empty.style.display = 'none';
+
+            appendMessage('user', message);
+            const bubble = appendMessage('assistant', null);
+
+            try {
+                const resp = await fetch('/Chat/Send', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ message, history, temperature: parseFloat(temp.value) })
+                });
+
+                if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+                const data = await resp.json();
+
+                bubble.classList.remove('thinking');
+                bubble.textContent = data.result;
+
+                history.push({ role: 'user',      content: message     });
+                history.push({ role: 'assistant', content: data.result });
+
+            } catch (err) {
+                bubble.classList.remove('thinking');
+                bubble.classList.add('error');
+                bubble.textContent = `Error: ${err.message}`;
+            } finally {
+                sendBtn.disabled = false;
+                input.focus();
+            }
+        }
+
+        function appendMessage(role, content) {
+            const wrap = document.createElement('div');
+            wrap.className = 'msg-wrap ' + role;
+
+            const avatar = document.createElement('div');
+            avatar.className = 'avatar';
+            avatar.textContent = role === 'user' ? 'U' : 'AI';
+
+            const bubble = document.createElement('div');
+            bubble.className = 'bubble ' + role;
+
+            if (content === null) {
+                bubble.classList.add('thinking');
+                bubble.innerHTML = '<span></span><span></span><span></span>';
+            } else {
+                bubble.textContent = content;
+            }
+            wrap.appendChild(avatar);
+            wrap.appendChild(bubble);
+
+            win.appendChild(wrap);
+            win.scrollTop = win.scrollHeight;
+            return bubble;
+        }
+    </script>
+}

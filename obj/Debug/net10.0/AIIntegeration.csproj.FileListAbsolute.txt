@@ -1,0 +1,220 @@
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.csproj.AssemblyReference.cache
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.AssemblyInfoInputs.cache
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.AssemblyInfo.cs
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.csproj.CoreCompileInputs.cache
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.RazorAssemblyInfo.cache
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.RazorAssemblyInfo.cs
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\appsettings.json
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.staticwebassets.runtime.json
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.staticwebassets.endpoints.json
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.exe
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.deps.json
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.runtimeconfig.json
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.dll
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.pdb
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\Markdig.dll
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\Microsoft.Extensions.AI.dll
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\Microsoft.Extensions.AI.Abstractions.dll
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\Microsoft.Extensions.AI.OpenAI.dll
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\OpenAI.dll
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\Infotech\source\repos\AIIntegeration\bin\Debug\net10.0\System.Numerics.Tensors.dll
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\scopedcss\bundle\AIIntegeration.styles.css
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\scopedcss\projectbundle\AIIntegeration.bundle.scp.css
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\jj0m08so9z-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\5og2ufs7h1-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\me3bfbewed-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\g9bpjtpc2h-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\mhfdji7xmh-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\01gox1fw4b-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\r0qg8qf7tz-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\qzoh0rzl08-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\25qvgfkyfe-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\4e6xd04hdi-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\3ga38u6ru4-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\3v6e9kgre6-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\td3lbh1rjw-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\vggo0noyh2-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\b8kdeognnn-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\moacltbof6-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\yqpxlzubwi-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\ecmidbtmwn-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\at99wa6cnm-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\oimhd1yix2-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\xqg0rjqyq1-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\d581hgxfmj-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\ap7oc8o7d2-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\nnqa0p1sy6-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\o384fhib2t-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\opq76h75jy-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\yy73zz49ni-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\o9dd0pi411-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\c4e0mxg7dh-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\b7nflvm2eb-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\mm4li1ci0k-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\4v8swbas4l-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\hj0l9hj7hy-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\yp2ifrtzhq-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\8jjenjn498-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\dgjmk47atf-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\x0ferjx6p5-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\qejr2vnpmc-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\0pvnpnslh8-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\aou3dhtpkd-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\dpv399f73j-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\rpuo4xzv53-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\42tcp1smen-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\ey4bw1dgx6-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\k9ihg9vv6p-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\9v0cdz1ee3-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\yqu2kcf4th-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\dttnnzg9f1-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\yr4z5wiimh-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\31j0c3aksq-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\pislyfdpig-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\s13g8ouzmx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\qgfxpijh1f-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\402p8w7wn1-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\xj2n3za1n3-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\gd2v65g8a4-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\dd71tbnro2-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\q9wqtckdwi-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\9bucjak0ss-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\jh7uvxq937-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\hh6i1dcupb-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\sobnijy0k3-{0}-18hraoc2zf-18hraoc2zf.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\01mvkj6o94-{0}-18hraoc2zf-18hraoc2zf.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntege.2B45208C.Up2Date
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.dll
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\refint\AIIntegeration.dll
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.pdb
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.genruntimeconfig.cache
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\ref\AIIntegeration.dll
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\77uu0ab4b3-{0}-xhldocdryb-xhldocdryb.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\t954xror2y-{0}-ujfknwpkjb-ujfknwpkjb.gz
+C:\Users\Infotech\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\naplaba7yl-{0}-11u9vglniq-11u9vglniq.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\appsettings.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.staticwebassets.endpoints.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.staticwebassets.runtime.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.exe
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.deps.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.runtimeconfig.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.dll
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\AIIntegeration.pdb
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\Markdig.dll
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\Microsoft.Extensions.AI.dll
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\Microsoft.Extensions.AI.Abstractions.dll
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\Microsoft.Extensions.AI.OpenAI.dll
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\OpenAI.dll
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\bin\Debug\net10.0\System.Numerics.Tensors.dll
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.csproj.AssemblyReference.cache
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.AssemblyInfoInputs.cache
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.AssemblyInfo.cs
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.csproj.CoreCompileInputs.cache
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.RazorAssemblyInfo.cache
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.RazorAssemblyInfo.cs
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\scopedcss\bundle\AIIntegeration.styles.css
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\scopedcss\projectbundle\AIIntegeration.bundle.scp.css
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\t954xror2y-{0}-ujfknwpkjb-ujfknwpkjb.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\77uu0ab4b3-{0}-xhldocdryb-xhldocdryb.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\naplaba7yl-{0}-11u9vglniq-11u9vglniq.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\jj0m08so9z-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\5og2ufs7h1-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\me3bfbewed-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\g9bpjtpc2h-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\mhfdji7xmh-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\01gox1fw4b-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\r0qg8qf7tz-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\qzoh0rzl08-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\25qvgfkyfe-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\4e6xd04hdi-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\3ga38u6ru4-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\3v6e9kgre6-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\td3lbh1rjw-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\vggo0noyh2-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\b8kdeognnn-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\moacltbof6-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\yqpxlzubwi-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\ecmidbtmwn-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\at99wa6cnm-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\oimhd1yix2-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\xqg0rjqyq1-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\d581hgxfmj-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\ap7oc8o7d2-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\nnqa0p1sy6-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\o384fhib2t-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\opq76h75jy-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\yy73zz49ni-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\o9dd0pi411-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\c4e0mxg7dh-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\b7nflvm2eb-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\mm4li1ci0k-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\4v8swbas4l-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\hj0l9hj7hy-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\yp2ifrtzhq-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\8jjenjn498-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\dgjmk47atf-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\x0ferjx6p5-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\qejr2vnpmc-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\0pvnpnslh8-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\aou3dhtpkd-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\dpv399f73j-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\rpuo4xzv53-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\42tcp1smen-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\ey4bw1dgx6-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\k9ihg9vv6p-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\9v0cdz1ee3-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\yqu2kcf4th-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\dttnnzg9f1-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\yr4z5wiimh-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\31j0c3aksq-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\pislyfdpig-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\s13g8ouzmx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\qgfxpijh1f-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\402p8w7wn1-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\xj2n3za1n3-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\gd2v65g8a4-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\dd71tbnro2-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\q9wqtckdwi-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\9bucjak0ss-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\jh7uvxq937-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\hh6i1dcupb-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\sobnijy0k3-{0}-18hraoc2zf-18hraoc2zf.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\compressed\01mvkj6o94-{0}-18hraoc2zf-18hraoc2zf.gz
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntege.2B45208C.Up2Date
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.dll
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\refint\AIIntegeration.dll
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.pdb
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\AIIntegeration.genruntimeconfig.cache
+C:\Users\Moaz Sameh\source\repos\AIIntegeration\obj\Debug\net10.0\ref\AIIntegeration.dll

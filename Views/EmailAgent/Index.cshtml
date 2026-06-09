@@ -1,0 +1,97 @@
+﻿@{
+    ViewData["Title"] = "Email Agent";
+}
+
+<div class="header">
+    <p class="header-eyebrow">✦ AI Agent</p>
+    <h1>Smart <span>Email</span> Summarizer</h1>
+    <p>
+        Ask the agent to summarize, categorize, or prioritize your inbox.<br>
+        It reads every message and returns structured analysis instantly.
+    </p>
+</div>
+
+<div class="card">
+
+    <div class="examples">
+        <span class="examples-label">Try →</span>
+        <button class="ex">Summarize all my emails</button>
+        <button class="ex">Show urgent emails only</button>
+        <button class="ex">Any meeting invites?</button>
+        <button class="ex">What's the finance email about?</button>
+    </div>
+
+    <div class="input-row">
+        <input type="text" id="msgInput" placeholder="Ask about your inbox…" autocomplete="off" />
+        <button id="sendBtn" type="button">Send ↗</button>
+    </div>
+
+    <div class="reply-header">
+        <div class="reply-dot" id="statusDot"></div>
+        <span id="statusLabel">waiting for input</span>
+    </div>
+
+    <pre id="reply" class="placeholder">Agent response will appear here…</pre>
+
+</div>
+
+@section Scripts {
+    <script>
+        const input    = document.getElementById('msgInput');
+        const btn      = document.getElementById('sendBtn');
+        const reply    = document.getElementById('reply');
+        const dot      = document.getElementById('statusDot');
+        const lbl      = document.getElementById('statusLabel');
+
+        document.querySelectorAll('.ex').forEach(b =>
+            b.addEventListener('click', () => {
+                input.value = b.textContent;
+                input.focus();
+            })
+        );
+
+       input.addEventListener('keydown', e => {
+            if (e.key === 'Enter') sendMessage();
+        });
+
+        btn.addEventListener('click', sendMessage);
+
+        function setStatus(state, text) {
+            lbl.textContent = text;
+            dot.className   = 'reply-dot' + (state === 'active' ? ' active' : '');
+        }
+
+        async function sendMessage() {
+            const message = input.value.trim();
+            if (!message) return;
+
+            btn.disabled = true;
+            reply.className = 'thinking-dots';
+            reply.textContent = 'Agent is thinking';
+            setStatus('active', 'processing…');
+
+            try {
+                const resp = await fetch('/EmailAgent/Send', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ prompt: message })
+                });
+
+                if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+
+                const data = await resp.json();
+
+                reply.className = '';
+                reply.textContent = data.result ?? 'No response from agent.';
+                setStatus('idle', 'response received');
+
+            } catch (err) {
+                reply.className = 'error-state';
+                reply.textContent = `Error: ${err.message}`;
+                setStatus('idle', 'error');
+            } finally {
+                btn.disabled = false;
+            }
+        }
+    </script>
+}
